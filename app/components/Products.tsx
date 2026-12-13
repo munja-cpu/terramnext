@@ -59,14 +59,13 @@ function ProductCard({
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
       </div>
 
-      <div className="mt-4 text-center">
-        <h3 className="font-serif text-base text-[#d0ad7e] transition-colors group-hover:text-white md:text-lg">
-          {item.name}
-        </h3>
-        <p className="mt-1 text-xs tracking-widest text-white/40">
-          POGLEDAJ TERARIJUM
-        </p>
-      </div>
+      
+<div className="mt-4 text-center">
+  <h3 className="font-serif text-base text-[#d0ad7e] transition-colors group-hover:text-white md:text-lg">
+    {item.name}
+  </h3>
+</div>
+
     </Link>
   );
 }
